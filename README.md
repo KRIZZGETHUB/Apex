@@ -1,7 +1,5 @@
 # 🏔️ Apex — Auto Clicker for macOS
 
-Dark dashboard-style auto clicker with a custom Apex icon, packaged as a real Mac app and DMG installer.
-
 > ⚠️ **Warning:** Many Roblox games ban auto-clickers. Only use it in games that allow it, at your own risk.
 
 ## ✨ Features
